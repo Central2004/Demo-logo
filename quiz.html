@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ScamDetect</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Scam Detection System</h1>
+
+<!-- Question -->
+<div id="question"></div>
+
+<!-- Drop Zones -->
+<div class="zones">
+    <div id="scam" class="drop">SCAM</div>
+    <div id="safe" class="drop">SAFE</div>
+</div>
+
+<!-- Info -->
+<div id="info"></div>
+
+<div id="progressBar"><div id="progress"></div></div>
+
+<!-- Map -->
+<div id="map"></div>
+
+<canvas id="chart"></canvas>
+
+
+<div class="controls">
+    <button onclick="playMusic()">▶ Play Focus Music</button>
+<button onclick="pauseMusic()">⏸ Pause</button>
+    <button onclick="upgrade()">Upgrade PRO</button>
+</div>
+
+<div class="card">
+    <h3>Leave a Comment</h3>
+    <input type="text" id="commentInput" placeholder="Write something...">
+    <button onclick="addComment()">Post</button>
+
+    <div id="commentsList"></div>
+</div>
+
+<audio id="music" controls>
+    <source src="528hz.mp3" type="audio/mpeg">
+</audio>
+<audio id="music" src="sounds/528hz.mp3"></audio>
+
+</div>
+
+<script src="quiz.js"></script>
+
+</body>
+</html>
